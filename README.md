@@ -17,18 +17,8 @@
 <p align="center"><img src="./stack.svg" alt="Technology stack" width="100%"></p>
 
 <p align="center">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="58" alt="HTML5"></a>&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="58" alt="CSS3"></a>&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="58" alt="JavaScript"></a>&nbsp;&nbsp;
-  <a href="https://www.php.net/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" height="58" alt="PHP"></a>&nbsp;&nbsp;
-  <a href="https://www.python.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="58" alt="Python"></a>&nbsp;&nbsp;
-  <a href="https://www.mysql.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" height="58" alt="MySQL"></a>&nbsp;&nbsp;
-  <a href="https://git-scm.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="58" alt="Git"></a>&nbsp;&nbsp;
-  <a href="https://www.linux.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="58" alt="Linux"></a>&nbsp;&nbsp;
-  <a href="https://github.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" height="58" alt="GitHub"></a>
+  <code>HTML</code>&nbsp; <code>CSS</code>&nbsp; <code>JavaScript</code>&nbsp; <code>PHP</code>&nbsp; <code>Python</code>&nbsp; <code>MySQL</code>&nbsp; <code>Git</code>&nbsp; <code>Linux</code>&nbsp; <code>GitHub</code>
 </p>
-
-<p align="center"><code>HTML</code>&nbsp; <code>CSS</code>&nbsp; <code>JavaScript</code>&nbsp; <code>PHP</code>&nbsp; <code>Python</code>&nbsp; <code>MySQL</code>&nbsp; <code>Git</code>&nbsp; <code>Linux</code></p>
 
 <br>
 

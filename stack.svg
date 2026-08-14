@@ -1,1 +1,98 @@
-<svg width="1200" height="160" viewBox="0 0 1200 160" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g" x1="0" y1="0" x2="1200" y2="0"><stop stop-color="#00E5FF"/><stop offset=".5" stop-color="#7C3AED"/><stop offset="1" stop-color="#FF2D92"/></linearGradient></defs><rect width="1200" height="160" rx="24" fill="#080D14"/><rect x="1" y="1" width="1198" height="158" rx="23" fill="none" stroke="#26344A"/><text x="42" y="53" fill="#6D8199" font-family="ui-monospace,monospace" font-size="15" letter-spacing="3">02 // TECHNOLOGY ARRAY</text><text x="42" y="98" fill="#F5F7FA" font-family="Inter,Arial,sans-serif" font-size="31" font-weight="850">TOOLS I USE TO BUILD</text><rect x="42" y="132" width="1116" height="2" fill="#1E2C3B"/><rect x="42" y="132" width="230" height="2" fill="url(#g)"><animate attributeName="x" values="42;928;42" dur="5.4s" repeatCount="indefinite"/></rect></svg>
+<svg width="1200" height="610" viewBox="0 0 1200 610" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="610"><stop stop-color="#070B11"/><stop offset="1" stop-color="#0C111A"/></linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1110" y2="0"><stop stop-color="#00E5FF"/><stop offset=".5" stop-color="#7C3AED"/><stop offset="1" stop-color="#FF2E88"/></linearGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="610" rx="24" fill="url(#bg)"/>
+<rect x="1" y="1" width="1198" height="608" rx="23" fill="none" stroke="#253449"/>
+<text x="42" y="52" fill="#73859B" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" letter-spacing="3">02 // TECHNOLOGY MATRIX</text>
+<rect x="42" y="74" width="1116" height="2" fill="#1C2734"/>
+<rect x="42" y="74" width="240" height="2" fill="url(#line)" filter="url(#glow)"><animate attributeName="width" values="160;1116;160" dur="6s" repeatCount="indefinite"/></rect>
+
+<g font-family="Inter,Arial,sans-serif">
+  <!-- row1 -->
+  <g transform="translate(42,112)">
+    <rect width="342" height="128" rx="18" fill="#0F1621" stroke="#2C3D52"/>
+    <path d="M28 23H82L77 84L55 91L33 84Z" fill="#E34F26"/>
+    <path d="M39 39H70L68 49H42L43 59H67L65 73L55 76L45 73L44 67H35L36 80L55 86L74 80L79 30H36Z" fill="#FFF" opacity=".96"/>
+    <text x="104" y="54" fill="#F8FAFC" font-size="22" font-weight="800">HTML5</text>
+    <text x="104" y="82" fill="#7D8FA6" font-family="ui-monospace,monospace" font-size="13">structure</text>
+    <circle cx="308" cy="94" r="4" fill="#25F4A4"/>
+  </g>
+  <g transform="translate(429,112)">
+    <rect width="342" height="128" rx="18" fill="#0F1621" stroke="#2C3D52"/>
+    <path d="M28 23H82L77 84L55 91L33 84Z" fill="#1572B6"/>
+    <path d="M39 39H70L69 49H42L41 58H67L64 74L55 78L46 74L45 66H36L38 80L55 86L73 80L79 30H36Z" fill="#FFF" opacity=".96"/>
+    <text x="104" y="54" fill="#F8FAFC" font-size="22" font-weight="800">CSS3</text>
+    <text x="104" y="82" fill="#7D8FA6" font-family="ui-monospace,monospace" font-size="13">interface</text>
+    <circle cx="308" cy="94" r="4" fill="#25F4A4"/>
+  </g>
+  <g transform="translate(816,112)">
+    <rect width="342" height="128" rx="18" fill="#0F1621" stroke="#2C3D52"/>
+    <rect x="28" y="25" width="54" height="54" rx="8" fill="#F7DF1E"/>
+    <text x="42" y="63" fill="#101113" font-size="30" font-weight="900">JS</text>
+    <text x="104" y="54" fill="#F8FAFC" font-size="22" font-weight="800">JavaScript</text>
+    <text x="104" y="82" fill="#7D8FA6" font-family="ui-monospace,monospace" font-size="13">interaction</text>
+    <circle cx="308" cy="94" r="4" fill="#25F4A4"/>
+  </g>
+
+  <!-- row2 -->
+  <g transform="translate(42,257)">
+    <rect width="342" height="128" rx="18" fill="#0F1621" stroke="#2C3D52"/>
+    <ellipse cx="55" cy="52" rx="31" ry="18" fill="#777BB4"/>
+    <text x="36" y="59" fill="#FFF" font-size="21" font-style="italic" font-weight="700">php</text>
+    <text x="104" y="54" fill="#F8FAFC" font-size="22" font-weight="800">PHP</text>
+    <text x="104" y="82" fill="#7D8FA6" font-family="ui-monospace,monospace" font-size="13">backend</text>
+    <circle cx="308" cy="94" r="4" fill="#25F4A4"/>
+  </g>
+  <g transform="translate(429,257)">
+    <rect width="342" height="128" rx="18" fill="#0F1621" stroke="#2C3D52"/>
+    <path d="M54 24C39 24 38 31 38 41V51H60V56H29C19 56 15 64 15 76C15 88 22 95 32 95H42V81C42 70 50 63 61 63H81C91 63 99 55 99 45V39C99 29 91 24 81 24Z" fill="#3776AB"/>
+    <circle cx="48" cy="36" r="3" fill="#FFF"/>
+    <path d="M61 103C76 103 77 96 77 86V76H55V71H86C96 71 100 63 100 51C100 39 93 32 83 32H73V46C73 57 65 64 54 64H34C24 64 16 72 16 82V88C16 98 24 103 34 103Z" fill="#FFD43B" transform="translate(18,-5)"/>
+    <text x="104" y="54" fill="#F8FAFC" font-size="22" font-weight="800">Python</text>
+    <text x="104" y="82" fill="#7D8FA6" font-family="ui-monospace,monospace" font-size="13">AI / vision</text>
+    <circle cx="308" cy="94" r="4" fill="#25F4A4"/>
+  </g>
+  <g transform="translate(816,257)">
+    <rect width="342" height="128" rx="18" fill="#0F1621" stroke="#2C3D52"/>
+    <ellipse cx="55" cy="38" rx="31" ry="11" fill="#4479A1"/>
+    <rect x="24" y="38" width="62" height="39" fill="#4479A1"/>
+    <ellipse cx="55" cy="77" rx="31" ry="11" fill="#2E5E7D"/>
+    <path d="M24 53C24 59 38 64 55 64C72 64 86 59 86 53" fill="none" stroke="#fff" opacity=".5"/>
+    <text x="104" y="54" fill="#F8FAFC" font-size="22" font-weight="800">MySQL</text>
+    <text x="104" y="82" fill="#7D8FA6" font-family="ui-monospace,monospace" font-size="13">database</text>
+    <circle cx="308" cy="94" r="4" fill="#25F4A4"/>
+  </g>
+
+  <!-- row3 -->
+  <g transform="translate(42,402)">
+    <rect width="342" height="128" rx="18" fill="#0F1621" stroke="#2C3D52"/>
+    <rect x="29" y="27" width="50" height="50" rx="9" fill="#F05032" transform="rotate(45 54 52)"/>
+    <circle cx="42" cy="40" r="5" fill="#FFF"/><circle cx="62" cy="60" r="5" fill="#FFF"/><circle cx="42" cy="67" r="5" fill="#FFF"/>
+    <path d="M42 45V61M47 44L58 55" stroke="#FFF" stroke-width="3.5"/>
+    <text x="104" y="54" fill="#F8FAFC" font-size="22" font-weight="800">Git</text>
+    <text x="104" y="82" fill="#7D8FA6" font-family="ui-monospace,monospace" font-size="13">version control</text>
+    <circle cx="308" cy="94" r="4" fill="#25F4A4"/>
+  </g>
+  <g transform="translate(429,402)">
+    <rect width="342" height="128" rx="18" fill="#0F1621" stroke="#2C3D52"/>
+    <circle cx="55" cy="53" r="30" fill="#111827" stroke="#F6C445" stroke-width="4"/>
+    <text x="46" y="63" fill="#F6C445" font-family="ui-monospace,monospace" font-size="26" font-weight="800">_</text>
+    <text x="104" y="54" fill="#F8FAFC" font-size="22" font-weight="800">Linux</text>
+    <text x="104" y="82" fill="#7D8FA6" font-family="ui-monospace,monospace" font-size="13">environment</text>
+    <circle cx="308" cy="94" r="4" fill="#25F4A4"/>
+  </g>
+  <g transform="translate(816,402)">
+    <rect width="342" height="128" rx="18" fill="#0F1621" stroke="#2C3D52"/>
+    <circle cx="55" cy="51" r="28" fill="#F8FAFC"/>
+    <circle cx="44" cy="43" r="9" fill="#0D1117"/>
+    <circle cx="66" cy="43" r="9" fill="#0D1117"/>
+    <ellipse cx="55" cy="57" rx="15" ry="18" fill="#0D1117"/>
+    <text x="104" y="54" fill="#F8FAFC" font-size="22" font-weight="800">GitHub</text>
+    <text x="104" y="82" fill="#7D8FA6" font-family="ui-monospace,monospace" font-size="13">platform</text>
+    <circle cx="308" cy="94" r="4" fill="#25F4A4"/>
+  </g>
+</g>
+</svg>
