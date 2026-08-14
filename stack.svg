@@ -1,0 +1,19 @@
+<svg width="1100" height="220" viewBox="0 0 1100 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1100" height="220" rx="22" fill="#0B1016"/>
+<rect x="1" y="1" width="1098" height="218" rx="21" stroke="#253042"/>
+<text x="42" y="44" fill="#6C7A90" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15">03 / TECHNOLOGY</text>
+
+<g font-family="ui-monospace,Menlo,Consolas,monospace">
+<text x="42" y="86" fill="#00E5FF" font-size="14">BUILD</text>
+<text x="42" y="113" fill="#E5EAF0" font-size="18">HTML · CSS · JavaScript · PHP</text>
+
+<text x="42" y="156" fill="#7C3AED" font-size="14">DATA</text>
+<text x="42" y="183" fill="#E5EAF0" font-size="18">MySQL · SQL</text>
+
+<text x="610" y="86" fill="#10B981" font-size="14">AI</text>
+<text x="610" y="113" fill="#E5EAF0" font-size="18">Python · Computer Vision</text>
+
+<text x="610" y="156" fill="#FF3D9A" font-size="14">TOOLS</text>
+<text x="610" y="183" fill="#E5EAF0" font-size="18">Git · GitHub · Linux</text>
+</g>
+</svg>
