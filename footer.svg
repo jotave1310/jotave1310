@@ -1,12 +1,1 @@
-<svg width="1200" height="150" viewBox="0 0 1200 150" xmlns="http://www.w3.org/2000/svg">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1200" y2="0"><stop stop-color="#00E5FF"/><stop offset=".5" stop-color="#7C3AED"/><stop offset="1" stop-color="#FF2E88"/></linearGradient></defs>
-<rect width="1200" height="150" rx="24" fill="#080C12"/>
-<rect x="1" y="1" width="1198" height="148" rx="23" fill="none" stroke="#26344A"/>
-<text x="42" y="55" fill="#6F8198" font-family="ui-monospace,monospace" font-size="14">END OF PROFILE // JVA</text>
-<text x="42" y="92" fill="#F1F5F9" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="800">Build something worth remembering.</text>
-<circle cx="1120" cy="74" r="7" fill="#25F4A4"><animate attributeName="opacity" values=".2;1;.2" dur="1.5s" repeatCount="indefinite"/></circle>
-<rect x="42" y="120" width="1116" height="2" fill="#1C2735"/>
-<rect x="42" y="120" width="260" height="2" fill="url(#g)">
-  <animate attributeName="width" values="90;1116;90" dur="6s" repeatCount="indefinite"/>
-</rect>
-</svg>
+<svg width="1200" height="160" viewBox="0 0 1200 160" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g" x1="0" y1="0" x2="1200" y2="0"><stop stop-color="#00E5FF"/><stop offset=".5" stop-color="#7C3AED"/><stop offset="1" stop-color="#FF2D92"/></linearGradient></defs><rect width="1200" height="160" rx="24" fill="#070B11"/><rect x="1" y="1" width="1198" height="158" rx="23" fill="none" stroke="#26344A"/><text x="42" y="49" fill="#657A92" font-family="ui-monospace,monospace" font-size="13">JVA // END OF PROFILE</text><text x="42" y="91" fill="#F4F7FA" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="850">BUILD SOMETHING WORTH REMEMBERING.</text><text x="42" y="121" fill="#72869E" font-family="ui-monospace,monospace" font-size="13">Jotave1310 / 2026 / always iterating</text><circle cx="1120" cy="78" r="7" fill="#27F5A8"><animate attributeName="opacity" values=".18;1;.18" dur="1.3s" repeatCount="indefinite"/></circle><rect x="42" y="140" width="1116" height="2" fill="#1B2836"/><rect x="42" y="140" width="180" height="2" fill="url(#g)"><animate attributeName="width" values="70;1116;70" dur="6s" repeatCount="indefinite"/></rect></svg>
