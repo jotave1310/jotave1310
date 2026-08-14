@@ -1,0 +1,43 @@
+<svg width="1200" height="565" viewBox="0 0 1200 565" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="565"><stop stop-color="#080C12"/><stop offset="1" stop-color="#0B1018"/></linearGradient>
+ <linearGradient id="c1" x1="0" y1="0" x2="300" y2="0"><stop stop-color="#00E5FF"/><stop offset="1" stop-color="#7C3AED"/></linearGradient>
+ <linearGradient id="c2" x1="0" y1="0" x2="300" y2="0"><stop stop-color="#22D3EE"/><stop offset="1" stop-color="#10B981"/></linearGradient>
+ <linearGradient id="c3" x1="0" y1="0" x2="300" y2="0"><stop stop-color="#F43F5E"/><stop offset="1" stop-color="#A855F7"/></linearGradient>
+</defs>
+<rect width="1200" height="565" rx="24" fill="url(#bg)"/>
+<rect x="1" y="1" width="1198" height="563" rx="23" fill="none" stroke="#26344A"/>
+<text x="42" y="54" fill="#6F8198" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" letter-spacing="3">03 // SELECTED BUILDS</text>
+
+<g font-family="Inter,Arial,sans-serif">
+  <g transform="translate(42,92)">
+   <rect width="1116" height="130" rx="18" fill="#0F1621" stroke="#29384D"/>
+   <rect x="0" y="0" width="7" height="130" rx="4" fill="url(#c1)"/>
+   <text x="34" y="43" fill="#F8FAFC" font-size="28" font-weight="900">THE METHOD</text>
+   <text x="34" y="72" fill="#8A9CB3" font-family="ui-monospace,monospace" font-size="14">MANAGER CAREER / SIMULATION / GAME SYSTEMS</text>
+   <text x="34" y="103" fill="#C7D2DF" font-size="15">Football career simulation designed around clarity, pace and meaningful decisions.</text>
+   <text x="930" y="51" fill="#00E5FF" font-family="ui-monospace,monospace" font-size="14">PHP  JS  SQL</text>
+   <text x="1043" y="101" fill="#61738B" font-size="30">↗</text>
+  </g>
+
+  <g transform="translate(42,238)">
+   <rect width="1116" height="130" rx="18" fill="#0F1621" stroke="#29384D"/>
+   <rect x="0" y="0" width="7" height="130" rx="4" fill="url(#c2)"/>
+   <text x="34" y="43" fill="#F8FAFC" font-size="28" font-weight="900">AGROVISION</text>
+   <text x="34" y="72" fill="#8A9CB3" font-family="ui-monospace,monospace" font-size="14">COMPUTER VISION / AI / AGRITECH</text>
+   <text x="34" y="103" fill="#C7D2DF" font-size="15">AI-assisted crop monitoring and pest detection through computer vision.</text>
+   <text x="930" y="51" fill="#22D3EE" font-family="ui-monospace,monospace" font-size="14">PYTHON  CV</text>
+   <text x="1043" y="101" fill="#61738B" font-size="30">↗</text>
+  </g>
+
+  <g transform="translate(42,384)">
+   <rect width="1116" height="130" rx="18" fill="#0F1621" stroke="#29384D"/>
+   <rect x="0" y="0" width="7" height="130" rx="4" fill="url(#c3)"/>
+   <text x="34" y="43" fill="#F8FAFC" font-size="28" font-weight="900">THE CAGE</text>
+   <text x="34" y="72" fill="#8A9CB3" font-family="ui-monospace,monospace" font-size="14">SIMULATION / INTERACTION / GAME DESIGN</text>
+   <text x="34" y="103" fill="#C7D2DF" font-size="15">MMA career simulator built around pressure, timing, progression and momentum.</text>
+   <text x="930" y="51" fill="#F43F5E" font-family="ui-monospace,monospace" font-size="14">HTML  CSS  JS</text>
+   <text x="1043" y="101" fill="#61738B" font-size="30">↗</text>
+  </g>
+</g>
+</svg>
