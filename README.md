@@ -1,4 +1,4 @@
-<a href="https://joaoalvesdev.site/"><img src="./assets/joao-alves.svg" width="100%" alt="João Alves — Creative Developer. Abrir portfólio."></a>
+<a href="https://joaoalvesdev.site/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/ja.svg"><img src="./assets/joao-alves.svg" width="100%" alt="João Alves — Creative Developer. Abrir portfólio."></picture></a>
 
 Sou **João Alves**, desenvolvedor web de Cruzeiro, SP. Crio sites, landing pages e sistemas para empresas de todo o Brasil.
 
