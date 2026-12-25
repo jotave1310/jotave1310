@@ -1,32 +1,13 @@
-<a href="https://joaoalvesdev.site/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/ja.svg"><img src="./assets/joao-alves.svg" width="100%" alt="João Alves — Creative Developer. Abrir portfólio."></picture></a>
+<a href="https://joaoalvesdev.site/"><picture><source media="(max-width: 960px) and (prefers-reduced-motion: reduce)" srcset="./edicao/01-abertura-m-fixo.svg"><source media="(max-width: 960px)" srcset="./edicao/01-abertura-m.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./edicao/01-abertura-fixo.svg"><img src="./edicao/01-abertura.svg" width="100%" alt="João Alves — Creative Developer. Sou desenvolvedor web em Cruzeiro, SP. Crio sites e sistemas para empresas de todo o Brasil. Visitar meu portfólio."></picture></a>
 
-Sou **João Alves**, desenvolvedor web de Cruzeiro, SP. Crio sites, landing pages e sistemas para empresas de todo o Brasil.
+<a href="https://telesesteticaautomotiva.com.br"><picture><source media="(max-width: 960px) and (prefers-reduced-motion: reduce)" srcset="./edicao/02-teles-m-fixo.svg"><source media="(max-width: 960px)" srcset="./edicao/02-teles-m.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./edicao/02-teles-fixo.svg"><img src="./edicao/02-teles.svg" width="100%" alt="Teles Estética Automotiva. Site para comparar serviços e pedir um orçamento pelo WhatsApp. Abrir site."></picture></a>
 
-[Portfólio ↗︎](https://joaoalvesdev.site/)　 [LinkedIn ↗︎](https://www.linkedin.com/in/jo%C3%A3o-alves-57b808366)　 [Instagram ↗︎](https://www.instagram.com/alveesjao/)
+<a href="https://agrovision-h2eh.onrender.com/"><picture><source media="(max-width: 960px) and (prefers-reduced-motion: reduce)" srcset="./edicao/03-agro-m-fixo.svg"><source media="(max-width: 960px)" srcset="./edicao/03-agro-m.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./edicao/03-agro-fixo.svg"><img src="./edicao/03-agro.svg" width="100%" alt="AgroVision. Aplicação em Python e PWA que usa uma foto da planta e visão computacional para ajudar a detectar pragas no campo. Abrir projeto."></picture></a>
 
-## Projetos selecionados
+<a href="https://dashanalytics.netlify.app/"><picture><source media="(max-width: 960px) and (prefers-reduced-motion: reduce)" srcset="./edicao/04-expotin-m-fixo.svg"><source media="(max-width: 960px)" srcset="./edicao/04-expotin-m.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./edicao/04-expotin-fixo.svg"><img src="./edicao/04-expotin.svg" width="100%" alt="Expotin Vision. No painel, reuni câmeras e dados de vários ambientes para acompanhar tudo de uma vez. Abrir demonstração."></picture></a>
 
-<a href="https://telesesteticaautomotiva.com.br"><img src="./assets/teles.jpg" width="100%" alt="Teles Estética Automotiva — página inicial do site comercial"></a>
+<a href="https://joaoalvesdev.site/#process"><picture><source media="(max-width: 960px) and (prefers-reduced-motion: reduce)" srcset="./edicao/05-oficina-m-fixo.svg"><source media="(max-width: 960px)" srcset="./edicao/05-oficina-m.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./edicao/05-oficina-fixo.svg"><img src="./edicao/05-oficina.svg" width="100%" alt="Ferramentas. Interfaces com HTML, CSS, JavaScript, TypeScript e React. Servidores e dados com PHP, Python e MySQL. Trabalho com Git, GitHub e Linux. Conhecer meu processo."></picture></a>
 
-**[Teles Estética Automotiva](https://telesesteticaautomotiva.com.br)**<br>
-Desenvolvi o site para que o cliente possa comparar serviços, ver trabalhos da equipe e pedir um orçamento pelo WhatsApp direto do celular.
+<a href="https://wa.me/5512991887960?text=Ol%C3%A1%2C%20Jo%C3%A3o!%20Vim%20pelo%20seu%20GitHub%20e%20quero%20conversar%20sobre%20um%20projeto."><picture><source media="(max-width: 960px) and (prefers-reduced-motion: reduce)" srcset="./edicao/06-contato-m-fixo.svg"><source media="(max-width: 960px)" srcset="./edicao/06-contato-m.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./edicao/06-contato-fixo.svg"><img src="./edicao/06-contato.svg" width="100%" alt="Vamos conversar? Falar com João Alves pelo WhatsApp."></picture></a>
 
-<a href="https://agrovision-h2eh.onrender.com/"><img src="./assets/agro.jpg" width="100%" alt="AgroVision — página de análise de plantas com Python e PWA"></a>
-
-**[AgroVision](https://agrovision-h2eh.onrender.com/)**<br>
-A análise começa com uma foto da planta. Trabalhei na aplicação web que usa visão computacional para ajudar a identificar pragas no campo.
-
-<a href="https://dashanalytics.netlify.app/"><img src="./assets/expotin.jpg" width="100%" alt="Expotin Vision — painel de câmeras e dados de monitoramento"></a>
-
-**[Expotin Vision](https://dashanalytics.netlify.app/)**<br>
-Trabalhei no painel que reúne as imagens das câmeras e os dados de monitoramento para acompanhar vários ambientes na mesma tela.
-
-## Ferramentas
-
-Uso HTML, CSS, JavaScript, TypeScript e React nas interfaces. Também trabalho com PHP, Python, MySQL, Git, GitHub e Linux.
-
-No [meu portfólio](https://joaoalvesdev.site/), usei **Three.js e WebGL** para montar a assinatura JA em 16 lâminas. O mesmo desenho aparece aqui em SVG.
-
-<a href="https://www.instagram.com/alveesjao/"><img src="./assets/contato.svg" width="100%" alt="Vamos conversar? Abrir meu Instagram."></a>
-
-[Instagram ↗︎](https://www.instagram.com/alveesjao/)　 [LinkedIn ↗︎](https://www.linkedin.com/in/jo%C3%A3o-alves-57b808366)　 [Contato ↗︎](https://joaoalvesdev.site/#contact)
+<a href="https://www.linkedin.com/in/jo%C3%A3o-alves-57b808366"><picture><source media="(max-width: 960px) and (prefers-reduced-motion: reduce)" srcset="./edicao/07-linkedin-m-fixo.svg"><source media="(max-width: 960px)" srcset="./edicao/07-linkedin-m.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./edicao/07-linkedin-fixo.svg"><img src="./edicao/07-linkedin.svg" width="50%" alt="LinkedIn de João Alves"></picture></a><a href="https://www.instagram.com/alveesjao/"><picture><source media="(max-width: 960px) and (prefers-reduced-motion: reduce)" srcset="./edicao/08-instagram-m-fixo.svg"><source media="(max-width: 960px)" srcset="./edicao/08-instagram-m.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./edicao/08-instagram-fixo.svg"><img src="./edicao/08-instagram.svg" width="50%" alt="Instagram de João Alves, @alveesjao"></picture></a>
